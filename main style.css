@@ -1,0 +1,383 @@
+body {
+    font-family: "vazir" !important
+}
+.header-scrolled {
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  /* position: fixed; */
+
+}
+.Logo{
+     font-family: 'Vazirmatn', sans-serif;
+    font-size: 20px;
+    font-weight:800;
+    background: linear-gradient(90deg, #ffd194, #834b1a, #7d804c, #d37d0d);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 6s linear infinite;
+  }
+  @keyframes shine {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+
+}
+.icon{
+      background: linear-gradient(90deg, #ffd194, #834b1a, #7d804c, #d37d0d);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 6s linear infinite;
+}
+.card-border{
+    padding: 20px;
+    border-radius: 20% 5% 20% 5%;
+    background-color: #4b2e19;
+    color: white;
+    transition: all 0.5s;
+    
+}
+.card-border:hover{
+  /* رنگ روشن‌تر هنگام هاور */
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+  border-radius: 10%;
+}
+.coffee-btn2{
+    border-radius: 999px;
+    background-color: #382308;
+    font-weight: bold;
+    transition: all 0.5s;
+   
+}
+.coffee-btn2:hover{
+ transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+ 
+}
+.pho{
+   border-radius: 20% 5%  20% 5%;
+   
+}
+nav{
+    background: transparent !important;
+     
+   
+  
+}
+.img-border{
+    border-radius: 100px 0 100px 0;
+    border: 10px solid #4b2e19;
+}
+.coffee-btn {
+  background-color: #6f4e37; /* رنگ قهوه‌ای شبیه قهوه */
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 100px 0 100px 0; /* شکل بیضی شبیه دانه قهوه */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.coffee-btn1{
+      background-color: #6f4e37; /* رنگ قهوه‌ای شبیه قهوه */
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 100px 0 100px 0; /* شکل بیضی شبیه دانه قهوه */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.coffee-btn:hover {
+  background-color: #8b5a2b; /* رنگ روشن‌تر هنگام هاور */
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+}
+.coffee-btn1:hover {
+  background-color: #8b5a2b; /* رنگ روشن‌تر هنگام هاور */
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+}
+.img-border2{
+   border-radius: 50% 60% 40% 50% / 40% 60% 70% 30% ;
+     background-color: #4b2e19;
+     height: 420px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.59);
+}
+.img-border1{
+    border-radius: 40% 60% 70% 30% / 50% 60% 40% 50% ;
+    height: 400px;
+    border: 10px solid #4b2e19 ;
+     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.73);
+}
+.content{
+    background-color: #99887728;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+
+
+
+
+.hover-grow {
+    transition: all 0.5s;
+}
+
+.hover-grow:hover {
+    transform: scale(1.1);
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+p {
+    line-height: 1.8 !important;
+}
+
+
+.header {
+    background-color: #fff;
+    box-shadow: 0px 2px 20px rgb(1 41 112 / 10%);
+}
+
+.header-2 {
+    transition: all 0.5s;
+    padding: 20px;
+
+}
+.count-cart{
+    border-radius: 27% 1%  ;
+    border-bottom: 5px solid #4b2e19;
+}
+
+
+
+@media(max-width:992px) {
+    .header-2 {
+        background-color: #fff;
+    }
+}
+
+.intro {
+    width: 100%;
+    height: 100vh;
+    background: url(css/bc-img/b11_LE_upscale_ultra_x4_size_of_changes_10_intensity_10.jpg) top center no-repeat;
+    background-size: cover;
+}
+
+
+
+/* counts */
+.counts i {
+    font-size: 42px;
+}
+
+.counts  .blue {
+    color: #4154f1;
+}
+
+        .con1 {
+            /* display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px; */
+            padding: 40px;
+             
+          
+        }
+        .con2{
+        background-color: #99887728;
+        }
+        .branch {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            padding: 10px 30px;
+            text-align: center;
+            transition: all 0.4s ease;
+        }
+        .branch:hover, .menu-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            
+        }
+        .menu-item{
+                background: white;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            /* padding: 10px 10px; */
+            text-align: center;
+            transition: all 0.4s ease;
+            /* margin: 5px; */
+        }
+        .branch i, .menu-item i {
+            font-size: 50px;
+            /* background: linear-gradient(135deg, #d6a77a, #8b5e3c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent; */
+            margin-bottom: 15px;
+        }
+        .branch h2, .menu-item h3 {
+            font-family: 'Playfair Display', serif;
+            /* color: #6b3e2e; */
+        }
+        .branch p, .menu-item p {
+            /* color: #5c4a3f; */
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        .btn1 {
+            /* display: inline-block; */
+            margin-top: 15px;
+            background: linear-gradient(135deg, #8b5e3c, #d6a77a);
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            font-weight: bold;
+        }
+        .btn1:hover {
+            background: linear-gradient(135deg, #d6a77a, #8b5e3c);
+            transform: scale(1.08) rotate(-1deg);
+            box-shadow: 0 5px 15px rgba(139,94,60,0.4);
+        }
+        /* منوی خاص */
+        .menu-section {
+            /* background: linear-gradient(135deg, #e5c5a96d, #4e270585); */
+            /* padding: 60px 40px; */
+            text-align: center;
+        }
+        .menu-section h2 {
+            font-family: 'Playfair Display', serif;
+            /* color: #5c3d2e; */
+            font-size: 2em;
+            margin-bottom: 30px;
+        }
+        .menu-grid {
+            /* display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px; */
+        }
+        .menu-item {
+            border: 2px solid transparent;
+            background: white;
+            transition: all 0.4s ease;
+            border-left: 2px solid #4b2e19;
+            border-top: 2px solid #382308;
+        }
+        .menu-item:hover {
+            border: 2px solid #391e04;
+            transform: translateY(-5px) scale(1.05);
+        }
+        .price {
+            font-weight: bold;
+            color: #8b5e3c;
+            /* margin: 10px 0; */
+        }
+        .mug{
+             background: linear-gradient(90deg, #ffd194, #834b1a, #7d804c, #d37d0d);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 6s linear infinite;
+        }
+        .leaf{
+             background: linear-gradient(90deg, #2ecc71, #f1c40f, #e67e22);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 6s linear infinite;
+        }
+        .moon{
+      background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 6s linear infinite;
+        }
+        /* animation */
+        /* وقتی صفحه لود میشه */
+body {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1.2s ease-out forwards;
+}
+
+/* انیمیشن عمومی برای fade + بالا آمدن */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* برای هر سکشن جداگونه تا کمی با تأخیر بیان */
+/* حالت پنهان اولیه */
+.section1 {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 1s ease-out;
+}
+
+/* وقتی دیده میشه */
+.section1.show-section {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* footer */
+.social-link .icon1{
+font-size: 20px;
+color: #391e04;
+transition: all 0.8s ;
+}
+
+
+.footer hr{
+  width: 70%;
+  height:5px ;
+}
+footer .footer-links i{
+ font-size:13px ;
+}
+footer .footer-links a{
+ text-decoration: none;
+ color: #000000;
+ transition: all 0.8s ;
+}
+footer .footer-links a:hover{
+    color: #70450b;
+    margin-right: 3px;
+}
+
+
+
+
